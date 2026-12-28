@@ -105,13 +105,36 @@ details[open]>summary span{transform:rotate(45deg)}
 @media(max-width:760px){.site-header nav{display:none}.intro{grid-template-columns:1fr;padding-block:30px 25px;gap:24px}.intro h1{font-size:clamp(2.8rem,9vw,4rem);margin:13px 0}.intro-copy>p:not(.eyebrow){font-size:1rem}.intro .hero-actions{margin-top:20px}.intro-photo img{aspect-ratio:4/3}.proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.proof-grid>div:nth-child(3){border-left:none;padding-left:0}.proof-grid strong{font-size:2.35rem}.proof-grid>div{padding-left:13px}.proof-numbers{gap:6px}.proof-grid p{font-size:.78rem}.section-header{display:block;margin-bottom:18px}.section-header p{margin-top:8px}.work-buckets{grid-template-columns:1fr;gap:15px}.bucket-visual{height:230px}.bucket-copy{padding:18px 18px 0}.bucket-copy h3{min-height:0;font-size:1.75rem}.bucket-copy>p:not(.eyebrow){min-height:0}.more-projects{margin-inline:-18px}.more-projects summary{padding-inline:18px}.selected-work{padding-block:30px}.data-visual{padding:18px;gap:12px}.archive-links{grid-template-columns:1fr}.method-inner{padding-block:25px;gap:20px}.method-list{grid-template-columns:1fr 1fr;gap:18px}.about-compact{grid-template-columns:1fr;padding-block:31px;gap:16px}.case-photos img{height:240px}.contact-inner{padding-block:27px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
+
+.method-philosophy{color:var(--muted);font-size:1rem;margin-top:12px;max-width:400px;line-height:1.55}
+.collab-section{background:#f2edf8;border-top:1px solid var(--line)}
+.collab-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center;padding-block:42px}
+.collab-copy h2{font-size:clamp(2.35rem,4.1vw,3.5rem);line-height:1.06;margin:12px 0 15px}
+.collab-copy>p:not(.eyebrow){font-size:1rem;color:var(--muted);max-width:590px;margin:0 0 12px}
+.collab-copy .hero-actions{margin-top:22px}
+.venue-card{padding:24px;background:#fff;border:1px solid var(--line);border-radius:11px;min-width:0}
+.venue-card h3{font:400 1.6rem/1.2 Georgia,serif;letter-spacing:-.035em;margin-bottom:13px}
+.venue-card ul{list-style:none;padding:0;margin:0}
+.venue-card li{border-top:1px solid var(--line);padding:12px 0;color:var(--muted);font-size:.95rem;line-height:1.45}
+.venue-card li strong{display:block;color:var(--ink);font-size:.97rem;margin-bottom:3px}
+.venue-card li:last-child{padding-bottom:0}
+.contact-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;padding-block:39px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;min-width:0}
+.contact-email{display:block;flex-basis:100%;font-size:1rem;color:#e3d9f5;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.contact-alt{border:1px solid #b8a5db;background:transparent;color:white}
+.contact-alt:hover{background:#fff;color:var(--ink)}
+.contact-feedback{grid-column:1/-1;border-top:1px solid #6d5f86;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.contact-feedback strong{display:block;color:white;font-size:1rem}
+.contact-feedback p{margin:4px 0 0!important}
+.contact-feedback a{font-weight:700;color:#e3d4ff;text-decoration:underline;text-underline-offset:4px;flex-shrink:0}
+@media(max-width:760px){.collab-inner,.contact-inner{grid-template-columns:1fr;gap:22px;padding-block:30px}.venue-card{padding:20px}.contact-feedback{flex-direction:column;align-items:flex-start;gap:10px}.method-philosophy{max-width:100%}}
 </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="With Diana, home"><span>With Diana</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#process">Philosophy</a><a href="#about">About</a><a href="#collaborate">Collaborate</a></nav>
     <a class="nav-contact" href="#contact">Let's connect</a>
   </header>
   <main id="main">
@@ -120,7 +143,7 @@ details[open]>summary span{transform:rotate(45deg)}
         <p class="eyebrow"><span class="accent-line"></span> Community · Events · Impact</p>
         <h1 id="hero-title">Building communities.<br><em>Measuring impact.</em></h1>
         <p>I’m Diana, a Bay Area community builder and nonprofit data professional. I bring people together, create meaningful experiences, and use data to make them better.</p>
-        <div class="hero-actions"><a class="button primary" href="#work">Explore my work</a><a class="button secondary" href="https://docs.google.com/document/d/12ROzfD-zVPt9cG-sONMotchhJbFuIUi_cry7Ks4Fdps" target="_blank" rel="noopener noreferrer">Résumé ↗</a></div>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore my work</a><a class="button secondary" href="https://docs.google.com/document/d/12ROzfD-zVPt9cG-sONMotchhJbFuIUi_cry7Ks4Fdps" target="_blank" rel="noopener noreferrer">Résumé ↗</a><a class="button secondary" href="#collaborate">Host a gathering</a></div>
       </div>
       <figure class="intro-photo">
         <img data-photo="coach-palo-alto.jpg" alt="Collector community gathered outside the Coach store in Palo Alto" width="1600" height="1200" fetchpriority="high">
@@ -205,7 +228,7 @@ details[open]>summary span{transform:rotate(45deg)}
     </section>
     <section class="method-section" id="process" aria-labelledby="process-title">
       <div class="wrap method-inner">
-        <div><p class="eyebrow">My process</p><h2 id="process-title">People first.<br><em>Systems behind it.</em></h2></div>
+        <div><p class="eyebrow">My philosophy</p><h2 id="process-title">People first.<br><em>Systems behind it.</em></h2><p class="method-philosophy">I believe thoughtful experiences should make it easier for people to feel welcome, connect, and belong.</p></div>
         <ol class="method-list"><li><strong>Listen</strong><span>Understand the people and the need.</span></li><li><strong>Plan</strong><span>Define goals, logistics and roles.</span></li><li><strong>Deliver</strong><span>Execute, collaborate and adapt.</span></li><li><strong>Measure</strong><span>Use feedback and data to improve.</span></li></ol>
       </div>
     </section>
@@ -213,7 +236,32 @@ details[open]>summary span{transform:rotate(45deg)}
       <div><h2 id="about-title">A community builder<br>with an analyst’s eye.</h2><p>My background in social work and nonprofit analytics grounds my approach: create spaces where people belong, build systems that support them, and learn from the results.</p></div>
       <div class="about-facts"><span><strong>BSW</strong> CSU Long Beach</span><span><strong>5+ years</strong> Data, programs &amp; operations</span><span><strong>Bay Area</strong> California</span></div>
     </section>
-    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><h2 id="contact-title">Let’s make good things happen.</h2><p>Community engagement · events · partnerships · social impact</p></div><a href="https://www.linkedin.com/in/dianar0101/" target="_blank" rel="noopener noreferrer" class="button contact-button">Connect on LinkedIn ↗</a></div></section>
+    <section class="collab-section" id="collaborate" aria-labelledby="collab-title">
+      <div class="wrap collab-inner">
+        <div class="collab-copy">
+          <p class="eyebrow">Venue &amp; business partnerships</p>
+          <h2 id="collab-title">Great communities need <em>great spaces.</em></h2>
+          <p>I’m currently scouting venues and local businesses across the Bay Area and Northern California for upcoming NorCal Coachies gatherings.</p>
+          <p>Own a café, boutique, studio, or event space? Let’s explore a collaboration that brings people together, introduces our local community to your business, and creates value for everyone involved.</p>
+          <div class="hero-actions"><a class="button primary" href="mailto:withdiana.work@gmail.com?subject=Venue%20partnership%20inquiry">Explore a partnership</a><a class="button secondary" href="#work">See past collaborations</a></div>
+        </div>
+        <div class="venue-card">
+          <h3>What I’m looking for</h3>
+          <ul>
+            <li><strong>Welcoming local spaces</strong>Cafés, shops, creative studios, and unique gathering spaces.</li>
+            <li><strong>Intimate community experiences</strong>Typically 20–30 attendees, with flexibility for smaller gatherings.</li>
+            <li><strong>Mutually beneficial partnerships</strong>Thoughtful events that align with what your space and business offer.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow light">Let's connect</p><h2 id="contact-title">Let’s make good things happen.</h2><p>Have an opportunity, an idea for a collaboration, or just want to talk community, events, and impact? I’d love to hear from you.</p></div>
+        <div class="contact-actions"><a href="mailto:withdiana.work@gmail.com?subject=Hello%20Diana" class="button contact-button">Email me</a><a href="https://www.linkedin.com/in/dianar0101/" target="_blank" rel="noopener noreferrer" class="button contact-alt">Connect on LinkedIn</a><a class="contact-email" href="mailto:withdiana.work@gmail.com">withdiana.work@gmail.com</a></div>
+        <div class="contact-feedback"><div><strong>Have feedback on my portfolio?</strong><p>I'm always learning and would love to hear what resonates or what could be clearer.</p></div><a href="mailto:withdiana.work@gmail.com?subject=Portfolio%20feedback">Share feedback</a></div>
+      </div>
+    </section>
   </main>
   <footer class="wrap footer"><span>With Diana</span><a href="#top">Back to top ↑</a></footer>
   <dialog id="case-dialog" aria-labelledby="case-title"><div class="dialog-shell"><button type="button" class="dialog-close" aria-label="Close case study">×</button><div id="case-body"></div><button type="button" class="button secondary dialog-back">Back to projects</button></div></dialog>
